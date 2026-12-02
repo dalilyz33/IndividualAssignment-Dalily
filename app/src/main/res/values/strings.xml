@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Electricity Bill Estimator</string>
+    <string name="title_records">Saved Bills</string>
+    <string name="title_detail">Bill Details</string>
+    <string name="title_about">About</string>
+
+    <!-- Main screen -->
+    <string name="intro_notice">Choose a month, enter the kWh used (1 – 1000) and pick a rebate (0% – 5%), then tap Calculate.</string>
+    <string name="label_month">Month</string>
+    <string name="hint_units">Electricity used (kWh)</string>
+    <string name="helper_units">Whole number between 1 and 1000</string>
+    <string name="rebate_label">Rebate: %1$s</string>
+    <string name="rebate_hint">Slide to choose 0% – 5% (0.5% steps)</string>
+    <string name="calculate">Calculate</string>
+    <string name="save">Save</string>
+    <string name="view_records">View Saved Bills</string>
+    <string name="result_title">Result</string>
+    <string name="total_charges">Total charges</string>
+    <string name="final_cost">Final cost after rebate</string>
+
+    <!-- Messages -->
+    <string name="error_empty">Please enter the electricity units used</string>
+    <string name="error_range">Units must be between 1 and 1000 kWh</string>
+    <string name="toast_fix_input">Please correct the input first</string>
+    <string name="toast_saved">Bill saved</string>
+    <string name="toast_save_failed">Could not save the bill</string>
+    <string name="toast_updated">Bill updated</string>
+    <string name="toast_deleted">Bill deleted</string>
+    <string name="toast_not_found">Record not found</string>
+    <string name="empty_list">No saved bills yet.\nCalculate a bill and tap Save.</string>
+    <string name="list_hint">Tap a bill to view, edit or delete it</string>
+
+    <!-- Detail -->
+    <string name="update">Update</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete_title">Delete this bill?</string>
+    <string name="delete_message">This record will be permanently removed.</string>
+
+    <!-- Menu -->
+    <string name="menu_records">Saved Bills</string>
+    <string name="menu_about">About</string>
+
+    <!-- About Page -->
+    <string name="student_name">Nur Dalily Zulkifli</string>
+    <string name="student_id">Student ID: 2024413824</string>
+    <string name="course">ICT602 – Mobile Technology and Development</string>
+    <string name="copyright">© 2026 Nur Dalily Zulkifli. All rights reserved.</string>
+    <string name="website_label">Application website:</string>
+    <string name="website_url">https://github.com/dalily-2024413824/ICT602CDCS405CNurDalilyIndividualAssignment.git</string>
+    <string name="app_description">Electricity Bill Estimator calculates a monthly electricity bill from the number of kWh used, using the block tariff, then applies your rebate. Results are stored offline on the device.</string>
+    <string name="how_to_title">How to use</string>
+    <string name="how_to_body">1. On the main page, select month.
+        \n2. Type the electricity units used (kWh) from 1 to 1000.
+        \n3. Move the slider to choose a rebate from 0% to 5%.
+        \n4. Tap Calculate button to see the total charges and the final cost after rebate.
+        \n5. Tap Save button to store the result.
+        \n6. Tap View Saved Bills button to see every saved month and its final cost.
+        \n7. Tap any bill in the list to see its full details.
+        \n8. Use the menu at the top right to open Saved Bills or About page.
+        \n9. To edit a bill\'s information, go to Saved Bills, select a bill, change the information of the bill, and tap the Update button. The changes of the bill will be saved and updated.
+        \n10. To remove a bill, go to Saved Bills, select a bill, and tap the Delete button. The bill will be removed entirely.</string>
+
+    <string-array name="months">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+</resources>
